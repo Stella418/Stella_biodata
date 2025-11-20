@@ -7,18 +7,18 @@ while len(users) < 10:
 
     gender = input("Enter your gender: ")
 
-    if age >=3 or age <= 12:
-        category = "child"
+    if age >= 3 or age <= 12:
+        category = "Child"
     elif age <= 19:
-        category = "teenager"
+        category = "Teenager"
     elif age <= 39:
-        category = "young adult"
+        category = "Young adult"
     elif age <= 64:
-        category = "middle aged"
+        category = "Middle aged"
     elif age >= 65:
-        category = "senior"
+        category = "Senior"
     else:
-        category = "unknown"
+        category = "Unknown"
     
     users[name] = [age, category, gender]
     print(users)
